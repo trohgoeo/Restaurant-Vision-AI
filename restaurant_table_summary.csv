@@ -1,0 +1,4 @@
+table_id,completed_sessions,average_completed_duration_minutes,open_sessions_at_video_end
+T1,1,0.3,1
+T2,1,0.36,0
+T3,1,0.3,0

@@ -1,0 +1,21 @@
+RESTAURANT VISION AI — EVALUATION REPORT
+=============================================
+Checks passed: 11/11
+Checks failed: 0
+Frames evaluated: 648
+Tables configured: 3
+Occupancy events: 8
+Seating sessions: 4
+
+Individual checks:
+PASS — Occupancy history exists Frames recorded: 648
+PASS — All configured tables are present Expected: ['T1', 'T2', 'T3'] | Found: ['T1', 'T2', 'T3']
+PASS — Frame data and occupancy values are valid 
+PASS — Frame numbers are strictly increasing 
+PASS — Events DataFrame exists 
+PASS — Sessions DataFrame exists 
+PASS — Table summary exists 
+PASS — Processed occupancy video is readable Video frames: 648
+PASS — Video and occupancy history frame counts match Video: 648 | History: 648
+PASS — SQLite database integrity 
+PASS — All required database tables exist Found: ['occupancy_events', 'seating_sessions', 'table_current_status', 'table_summary']

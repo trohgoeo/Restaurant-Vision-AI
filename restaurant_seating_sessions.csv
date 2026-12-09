@@ -1,0 +1,5 @@
+table_id,start_frame,end_frame,duration_seconds,duration_minutes,left_censored,session_status
+T3,25,469.0,17.76,0.3,False,COMPLETED
+T1,25,480.0,18.2,0.3,False,COMPLETED
+T2,25,568.0,21.72,0.36,False,COMPLETED
+T1,516,,5.28,0.09,False,OPEN_AT_VIDEO_END
